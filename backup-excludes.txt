@@ -1,0 +1,40 @@
+# rsync exclude patterns for backup.sh
+# One pattern per line. No leading slash => matches the basename at ANY depth.
+# Trailing slash => directory only. Spaces are literal (don't quote them).
+
+# --- macOS / misc cruft ---
+.DS_Store
+Thumbs.db
+
+# --- generic cache dirs (XDG, apps, flatpak, libreoffice, telegram, ...) ---
+.cache/
+cache/
+Cache/
+
+# --- Electron / Chromium app caches ---
+Code Cache/
+GPUCache/
+CacheStorage/
+ShaderCache/
+GrShaderCache/
+DawnCache/
+DawnGraphiteCache/
+DawnWebGPUCache/
+
+# --- package-manager caches ---
+_cacache/
+.npm/_cacache/
+
+# --- Python caches ---
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# --- JS/build tool caches ---
+.turbo/
+.next/
+.parcel-cache/
+.gradle/
+node_modules/.cache/

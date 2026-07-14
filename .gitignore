@@ -1,0 +1,7 @@
+# logs
+*.log
+logs/
+
+# editor / OS cruft
+*.swp
+.DS_Store
